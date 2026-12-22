@@ -1,0 +1,295 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- *
+ * This software is distributed in the hope that it will be useful,
+ * but is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR
+ * CONDITIONS OF ANY KIND, without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+ *
+ * This software may only be used to program products purchased from
+ * Analog Devices for incorporation by you into audio products that
+ * are intended for resale to audio product end users. This software
+ * may not be distributed whole or in any part to third parties.
+ *
+ * Copyright © 2026 Analog Devices, Inc. All rights reserved.
+ */
+-->
+<!--NetList XML file-->
+<NetList>
+    <IC name=" IC 1 " type="DSPSigma100">
+        <Schematic>
+            <Algorithm name="SquareAlg2" friendlyname="Square Wave " cell="Square2 " location="{X=24, Y=539} " Growth="0 " GrowthB="0 " FS="48000">
+                <Link pin="O_C22_A0_P1_out" dir="out" link="Link50" />
+            </Algorithm>
+            <Algorithm name="RegReadAlgADCIn1" friendlyname="Auxiliary ADC Input " cell="Potentiometer " location="{X=-72, Y=-93} " Growth="0 " GrowthB="0 " FS="48000">
+                <Link pin="O_C47_A0_P1_out" dir="out" link="Link2" />
+            </Algorithm>
+            <Algorithm name="ICSigma100In1" friendlyname="170x\140x input " cell="Input1 " location="{X=-82, Y=82.11112} " Growth="10 " GrowthB="0 " FS="48000">
+                <Link pin="O_C149_A0_P1_out" dir="out" link="Link3" />
+                <Link pin="O_C149_A0_P2_out" dir="out" link="Link5" />
+            </Algorithm>
+            <Algorithm name="DCInpAlg7" friendlyname="dc Input " cell="DC2_5 " location="{X=-72, Y=-189.284} " Growth="0 " GrowthB="0 " FS="48000">
+                <Link pin="O_C322_A0_P1_out" dir="out" link="Link1" />
+            </Algorithm>
+            <Algorithm name="DCInpAlg4" friendlyname="dc Input " cell="DC2_7 " location="{X=608, Y=625.7126} " Growth="0 " GrowthB="0 " FS="48000">
+                <Link pin="O_C54_A0_P1_out" dir="out" link="Link56" />
+            </Algorithm>
+            <Algorithm name="SawAlg1" friendlyname="Sawtooth Wave " cell="Sawtooth1 " location="{X=800, Y=636.4904} " Growth="0 " GrowthB="0 " FS="48000">
+                <Link pin="O_C186_A0_P1_out" dir="out" link="Link4" />
+            </Algorithm>
+            <Algorithm name="WhiteNAlgNew1" friendlyname="White Noise " cell="PinkNoiseSw " location="{X=-90, Y=315} " Growth="0 " GrowthB="0 " FS="48000">
+                <Link pin="O_C7_A0_P1_out" dir="out" link="Link11" />
+            </Algorithm>
+            <Algorithm name="DCInpAlg1" friendlyname="dc Input " cell="DC1 " location="{X=26, Y=616} " Growth="0 " GrowthB="0 " FS="48000">
+                <Link pin="O_C44_A0_P1_out" dir="out" link="Link52" />
+            </Algorithm>
+            <Algorithm name="SubAlg1" friendlyname="Subtract " cell="Sub1 " location="{X=33, Y=-163.4483} " Growth="2 " GrowthB="0">
+                <Link pin="I_C312_A0_P2_in" dir="in" link="Link1" />
+                <Link pin="I_C312_A0_P3_in" dir="in" link="Link2" />
+                <Link pin="O_C312_A0_P1_out" dir="out" link="Link55" />
+            </Algorithm>
+            <Algorithm name="DCBlockAlgDoublePrec1" friendlyname="DC Blocking " cell="DCB1 " location="{X=40, Y=90} " Growth="0 " GrowthB="0">
+                <Link pin="I_C364_A0_P1_in" dir="in" link="Link3" />
+                <Link pin="O_C364_A0_P2_out" dir="out" link="Link19" />
+            </Algorithm>
+            <Algorithm name="AbsAlg2" friendlyname="Absolute Value " cell="Abs1_2 " location="{X=914, Y=646.3553} " Growth="0 " GrowthB="0">
+                <Link pin="I_C192_A0_P1_in" dir="in" link="Link4" />
+                <Link pin="O_C192_A0_P2_out" dir="out" link="Link57" />
+            </Algorithm>
+            <Algorithm name="DCBlockAlgDoublePrec3" friendlyname="DC Blocking " cell="DCB1_3 " location="{X=28, Y=152.2222} " Growth="0 " GrowthB="0">
+                <Link pin="I_C202_A0_P1_in" dir="in" link="Link5" />
+                <Link pin="O_C202_A0_P2_out" dir="out" link="Link64" />
+            </Algorithm>
+            <Algorithm name="PinkFAlg1" friendlyname="Pink Noise Filter " cell="PinkFilt " location="{X=-6, Y=260} " Growth="0 " GrowthB="0">
+                <Link pin="I_C0_A0_P1_in" dir="in" link="Link11" />
+                <Link pin="O_C0_A0_P2_out" dir="out" link="Link61" />
+            </Algorithm>
+            <Algorithm name="AdderAlg1" friendlyname="Signal Mix " cell="Add1 " location="{X=160, Y=587} " Growth="2 " GrowthB="0">
+                <Link pin="I_C29_A0_P2_in" dir="in" link="Link50" />
+                <Link pin="I_C29_A0_P3_in" dir="in" link="Link52" />
+                <Link pin="O_C29_A0_P1_out" dir="out" link="Link51" />
+            </Algorithm>
+            <Algorithm name="GPOAlg2" friendlyname="General Purpose Output 100 " cell="Active LED " location="{X=270, Y=543.3723} " Growth="0 " GrowthB="0">
+                <Link pin="I_C3_A0_P1_in" dir="in" link="Link51" />
+            </Algorithm>
+            <Algorithm name="ExtSWGainDB1" friendlyname="Ext vol (SW slew) " cell="Pot_SW 1 " location="{X=119, Y=-115.8506} " Growth="1 " GrowthB="0">
+                <Link pin="I_C74_A0_P1_in" dir="in" link="Link55" />
+                <Link pin="I_C74_A0_P2_in" dir="in" link="Link19" />
+                <Link pin="O_C74_A0_P3_out" dir="out" link="Link0" />
+            </Algorithm>
+            <Algorithm name="ICSigma100Out5" friendlyname="170x\140x output " cell="REF " location="{X=242, Y=298.8018} " Growth="0 " GrowthB="0">
+                <Link pin="I_C64_A0_P1_in" dir="in" link="Link61" />
+            </Algorithm>
+            <Algorithm name="ICSigma100Out4" friendlyname="170x\140x output " cell="MIC " location="{X=190, Y=137.3704} " Growth="0 " GrowthB="0">
+                <Link pin="I_C167_A0_P1_in" dir="in" link="Link64" />
+            </Algorithm>
+            <Algorithm name="ExtSWGainDB2" friendlyname="Ext vol (SW slew) " cell="Pot_SW 2 " location="{X=197, Y=-169.8708} " Growth="1 " GrowthB="0">
+                <Link pin="I_C78_A0_P1_in" dir="in" link="Link55" />
+                <Link pin="I_C78_A0_P2_in" dir="in" link="Link0" />
+                <Link pin="O_C78_A0_P3_out" dir="out" link="Link59" />
+            </Algorithm>
+            <Algorithm name="monoMuxSwSlew1" friendlyname="Mono SW Slew " cell="SIGNAL_SWITCH " location="{X=451, Y=-165.321} " Growth="2 " GrowthB="0">
+                <Link pin="I_C184_A0_P2_in" dir="in" link="Link59" />
+                <Link pin="I_C184_A0_P3_in" dir="in" link="Link61" />
+                <Link pin="O_C184_A0_P1_out" dir="out" link="Link20" />
+            </Algorithm>
+            <Algorithm name="MonoEnvelopePeakAlg1" friendlyname="Mono Envelope Peak " cell="PeakEnv2 " location="{X=659, Y=427.2839} " Growth="0 " GrowthB="0">
+                <Link pin="I_C384_A0_P1_in" dir="in" link="Link59" />
+                <Link pin="O_C384_A0_P2_out" dir="out" link="Link58" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single6" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_1 " location="{X=577, Y=-172.2222} " Growth="1 " GrowthB="0">
+                <Link pin="I_C27_A0_P1_in" dir="in" link="Link20" />
+                <Link pin="O_C27_A0_P2_out" dir="out" link="Link12" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single5" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_2 " location="{X=671, Y=-172.2222} " Growth="1 " GrowthB="0">
+                <Link pin="I_C21_A0_P1_in" dir="in" link="Link12" />
+                <Link pin="O_C21_A0_P2_out" dir="out" link="Link13" />
+            </Algorithm>
+            <Algorithm name="CondAlg21" friendlyname="Condition " cell="ABCD 1 " location="{X=1006, Y=446} " Growth="0 " GrowthB="0">
+                <Link pin="I_C9_A0_P1_in" dir="in" link="Link58" />
+                <Link pin="I_C9_A0_P2_in" dir="in" link="Link57" />
+                <Link pin="I_C9_A0_P3_in" dir="in" link="Link58" />
+                <Link pin="I_C9_A0_P4_in" dir="in" link="Link56" />
+                <Link pin="O_C9_A0_P5_out" dir="out" link="Link6" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single4" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_3 " location="{X=766, Y=-172.2222} " Growth="1 " GrowthB="0">
+                <Link pin="I_C2_A0_P1_in" dir="in" link="Link13" />
+                <Link pin="O_C2_A0_P2_out" dir="out" link="Link14" />
+            </Algorithm>
+            <Algorithm name="GPOAlg3" friendlyname="General Purpose Output 100 " cell="Signal LED " location="{X=1172, Y=465.1482} " Growth="0 " GrowthB="0">
+                <Link pin="I_C302_A0_P1_in" dir="in" link="Link6" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single9" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_4 " location="{X=862, Y=-172.2222} " Growth="1 " GrowthB="0">
+                <Link pin="I_C102_A0_P1_in" dir="in" link="Link14" />
+                <Link pin="O_C102_A0_P2_out" dir="out" link="Link15" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single8" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_5 " location="{X=956, Y=-172.2222} " Growth="1 " GrowthB="0">
+                <Link pin="I_C98_A0_P1_in" dir="in" link="Link15" />
+                <Link pin="O_C98_A0_P2_out" dir="out" link="Link16" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single7" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_6 " location="{X=1051, Y=-172.2222} " Growth="1 " GrowthB="0">
+                <Link pin="I_C89_A0_P1_in" dir="in" link="Link16" />
+                <Link pin="O_C89_A0_P2_out" dir="out" link="Link17" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single10" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_7 " location="{X=1145, Y=-172.2222} " Growth="1 " GrowthB="0">
+                <Link pin="I_C119_A0_P1_in" dir="in" link="Link17" />
+                <Link pin="O_C119_A0_P2_out" dir="out" link="Link18" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single11" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_8 " location="{X=1242, Y=-170.2222} " Growth="1 " GrowthB="0">
+                <Link pin="I_C123_A0_P1_in" dir="in" link="Link18" />
+                <Link pin="O_C123_A0_P2_out" dir="out" link="Link25" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single14" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_9 " location="{X=594, Y=-49.38272} " Growth="1 " GrowthB="0">
+                <Link pin="I_C82_A0_P1_in" dir="in" link="Link25" />
+                <Link pin="O_C82_A0_P2_out" dir="out" link="Link30" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single17" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_10 " location="{X=691, Y=-49.38272} " Growth="1 " GrowthB="0">
+                <Link pin="I_C391_A0_P1_in" dir="in" link="Link30" />
+                <Link pin="O_C391_A0_P2_out" dir="out" link="Link46" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single20" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_11 " location="{X=787, Y=-45.67902} " Growth="1 " GrowthB="0">
+                <Link pin="I_C400_A0_P1_in" dir="in" link="Link46" />
+                <Link pin="O_C400_A0_P2_out" dir="out" link="Link47" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single19" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_12 " location="{X=881, Y=-45.67902} " Growth="1 " GrowthB="0">
+                <Link pin="I_C397_A0_P1_in" dir="in" link="Link47" />
+                <Link pin="O_C397_A0_P2_out" dir="out" link="Link48" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single18" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_13 " location="{X=976, Y=-45.67902} " Growth="1 " GrowthB="0">
+                <Link pin="I_C394_A0_P1_in" dir="in" link="Link48" />
+                <Link pin="O_C394_A0_P2_out" dir="out" link="Link49" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single21" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_14 " location="{X=1070, Y=-45.67902} " Growth="1 " GrowthB="0">
+                <Link pin="I_C403_A0_P1_in" dir="in" link="Link49" />
+                <Link pin="O_C403_A0_P2_out" dir="out" link="Link44" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single22" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_15 " location="{X=1167, Y=-43.67902} " Growth="1 " GrowthB="0">
+                <Link pin="I_C406_A0_P1_in" dir="in" link="Link44" />
+                <Link pin="O_C406_A0_P2_out" dir="out" link="Link45" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single16" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_16 " location="{X=602, Y=51.23456} " Growth="1 " GrowthB="0">
+                <Link pin="I_C379_A0_P1_in" dir="in" link="Link45" />
+                <Link pin="O_C379_A0_P2_out" dir="out" link="Link39" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single23" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_17 " location="{X=697, Y=51.23456} " Growth="1 " GrowthB="0">
+                <Link pin="I_C409_A0_P1_in" dir="in" link="Link39" />
+                <Link pin="O_C409_A0_P2_out" dir="out" link="Link41" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single26" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_18 " location="{X=793, Y=51.23456} " Growth="1 " GrowthB="0">
+                <Link pin="I_C418_A0_P1_in" dir="in" link="Link41" />
+                <Link pin="O_C418_A0_P2_out" dir="out" link="Link38" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single25" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_19 " location="{X=887, Y=51.23456} " Growth="1 " GrowthB="0">
+                <Link pin="I_C415_A0_P1_in" dir="in" link="Link38" />
+                <Link pin="O_C415_A0_P2_out" dir="out" link="Link40" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single24" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_20 " location="{X=982, Y=51.23456} " Growth="1 " GrowthB="0">
+                <Link pin="I_C412_A0_P1_in" dir="in" link="Link40" />
+                <Link pin="O_C412_A0_P2_out" dir="out" link="Link37" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single27" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_21 " location="{X=1076, Y=51.23456} " Growth="1 " GrowthB="0">
+                <Link pin="I_C421_A0_P1_in" dir="in" link="Link37" />
+                <Link pin="O_C421_A0_P2_out" dir="out" link="Link42" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single28" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_22 " location="{X=1173, Y=53.23456} " Growth="1 " GrowthB="0">
+                <Link pin="I_C424_A0_P1_in" dir="in" link="Link42" />
+                <Link pin="O_C424_A0_P2_out" dir="out" link="Link43" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single15" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_23 " location="{X=589, Y=144.4444} " Growth="1 " GrowthB="0">
+                <Link pin="I_C376_A0_P1_in" dir="in" link="Link43" />
+                <Link pin="O_C376_A0_P2_out" dir="out" link="Link31" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single29" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_24 " location="{X=684, Y=144.4444} " Growth="1 " GrowthB="0">
+                <Link pin="I_C427_A0_P1_in" dir="in" link="Link31" />
+                <Link pin="O_C427_A0_P2_out" dir="out" link="Link35" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single32" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_25 " location="{X=780, Y=144.4444} " Growth="1 " GrowthB="0">
+                <Link pin="I_C436_A0_P1_in" dir="in" link="Link35" />
+                <Link pin="O_C436_A0_P2_out" dir="out" link="Link36" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single31" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_26 " location="{X=874, Y=144.4444} " Growth="1 " GrowthB="0">
+                <Link pin="I_C433_A0_P1_in" dir="in" link="Link36" />
+                <Link pin="O_C433_A0_P2_out" dir="out" link="Link33" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single30" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_27 " location="{X=969, Y=144.4444} " Growth="1 " GrowthB="0">
+                <Link pin="I_C430_A0_P1_in" dir="in" link="Link33" />
+                <Link pin="O_C430_A0_P2_out" dir="out" link="Link32" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single33" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_28 " location="{X=1063, Y=144.4444} " Growth="1 " GrowthB="0">
+                <Link pin="I_C439_A0_P1_in" dir="in" link="Link32" />
+                <Link pin="O_C439_A0_P2_out" dir="out" link="Link34" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single34" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_29 " location="{X=1166, Y=147.679} " Growth="1 " GrowthB="0">
+                <Link pin="I_C442_A0_P1_in" dir="in" link="Link34" />
+                <Link pin="O_C442_A0_P2_out" dir="out" link="Link29" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single35" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_30 " location="{X=1263, Y=150.6173} " Growth="1 " GrowthB="0">
+                <Link pin="I_C445_A0_P1_in" dir="in" link="Link29" />
+                <Link pin="O_C445_A0_P2_out" dir="out" link="Link28" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single36" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_31 " location="{X=1360, Y=153.0864} " Growth="1 " GrowthB="0">
+                <Link pin="I_C448_A0_P1_in" dir="in" link="Link28" />
+                <Link pin="O_C448_A0_P2_out" dir="out" link="Link26" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single37" friendlyname="1 Channel - Double Precision " cell="AUTOEQ_32 " location="{X=1451, Y=156.6667} " Growth="1 " GrowthB="0">
+                <Link pin="I_C451_A0_P1_in" dir="in" link="Link26" />
+                <Link pin="O_C451_A0_P2_out" dir="out" link="Link27" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single13" friendlyname="1 Channel - Double Precision " cell="USER_HPF " location="{X=1343, Y=-169.6296} " Growth="1 " GrowthB="0">
+                <Link pin="I_C249_A0_P1_in" dir="in" link="Link27" />
+                <Link pin="O_C249_A0_P2_out" dir="out" link="Link24" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single1" friendlyname="1 Channel - Double Precision " cell="USER_LOW_EQ " location="{X=1444, Y=-170.6296} " Growth="1 " GrowthB="0">
+                <Link pin="I_C106_A0_P1_in" dir="in" link="Link24" />
+                <Link pin="O_C106_A0_P2_out" dir="out" link="Link7" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single2" friendlyname="1 Channel - Double Precision " cell="USER_MID_EQ " location="{X=1538, Y=-170.6296} " Growth="1 " GrowthB="0">
+                <Link pin="I_C109_A0_P1_in" dir="in" link="Link7" />
+                <Link pin="O_C109_A0_P2_out" dir="out" link="Link8" />
+            </Algorithm>
+            <Algorithm name="EQ1940Single3" friendlyname="1 Channel - Double Precision " cell="USER_HIGH_EQ " location="{X=1633, Y=-170.6296} " Growth="1 " GrowthB="0">
+                <Link pin="I_C114_A0_P1_in" dir="in" link="Link8" />
+                <Link pin="O_C114_A0_P2_out" dir="out" link="Link9" />
+            </Algorithm>
+            <Algorithm name="SingleBandLevelDetwOutDisplay2ndGen1" friendlyname="Single Band w Output Display 2ndGen " cell="Level1 " location="{X=1764, Y=-218.145} " Growth="0 " GrowthB="0">
+                <Link pin="I_C92_A0_P1_in" dir="in" link="Link9" />
+                <Link pin="O_C92_A0_P2_out" dir="out" link="Link10" />
+            </Algorithm>
+            <Algorithm name="Gain1940AlgNS1" friendlyname="Gain (no slew) " cell="MASTER_GAIN " location="{X=1840, Y=-253.5991} " Growth="0 " GrowthB="0">
+                <Link pin="I_C135_A0_P1_in" dir="in" link="Link10" />
+                <Link pin="O_C135_A0_P2_out" dir="out" link="Link60" />
+            </Algorithm>
+            <Algorithm name="CrossoverFilter2WayAlgSP1" friendlyname="2-Way Crossover Filter - Single Precision " cell="Crossover " location="{X=2042, Y=-163.2251} " Growth="0 " GrowthB="0">
+                <Link pin="I_C367_A0_P1_in" dir="in" link="Link60" />
+                <Link pin="O_C367_A0_P2_out" dir="out" link="Link21" />
+                <Link pin="O_C367_A0_P3_out" dir="out" link="Link22" />
+            </Algorithm>
+            <Algorithm name="ICSigma100Out3" friendlyname="170x\140x output " cell="LINE_OUT " location="{X=2037, Y=67.53943} " Growth="0 " GrowthB="0">
+                <Link pin="I_C112_A0_P1_in" dir="in" link="Link60" />
+            </Algorithm>
+            <Algorithm name="limiterAlg1" friendlyname="Limiter with Indicator " cell="LF_LIMIT " location="{X=2185, Y=-241.3684} " Growth="0 " GrowthB="0">
+                <Link pin="I_C34_A0_P1_in" dir="in" link="Link21" />
+                <Link pin="O_C34_A0_P2_out" dir="out" link="Link54" />
+                <Link pin="O_C34_A0_P3_out" dir="out" link="Link63" />
+            </Algorithm>
+            <Algorithm name="limiterAlg2" friendlyname="Limiter with Indicator " cell="HF_LIMIT " location="{X=2187, Y=-106.4474} " Growth="0 " GrowthB="0">
+                <Link pin="I_C52_A0_P1_in" dir="in" link="Link22" />
+                <Link pin="O_C52_A0_P2_out" dir="out" link="Link23" />
+                <Link pin="O_C52_A0_P3_out" dir="out" link="Link62" />
+            </Algorithm>
+            <Algorithm name="ICSigma100Out1" friendlyname="170x\140x output " cell="HF_DRIVER " location="{X=2351, Y=-55.76182} " Growth="0 " GrowthB="0">
+                <Link pin="I_C299_A0_P1_in" dir="in" link="Link23" />
+            </Algorithm>
+            <Algorithm name="ICSigma100Out2" friendlyname="170x\140x output " cell="LF_DRIVER " location="{X=2444, Y=-221.8167} " Growth="0 " GrowthB="0">
+                <Link pin="I_C301_A0_P1_in" dir="in" link="Link54" />
+            </Algorithm>
+            <Algorithm name="LogicAlgst1" friendlyname="LOGICst " cell="Logic1 " location="{X=1653, Y=440} " Growth="0 " GrowthB="0">
+                <Link pin="I_C205_A0_P1_in" dir="in" link="Link62" />
+                <Link pin="I_C205_A0_P2_in" dir="in" link="Link63" />
+                <Link pin="O_C205_A0_P3_out" dir="out" link="Link53" />
+            </Algorithm>
+            <Algorithm name="GPOAlg1" friendlyname="General Purpose Output 100 " cell="Limit LED " location="{X=1830, Y=441.1482} " Growth="0 " GrowthB="0">
+                <Link pin="I_C218_A0_P1_in" dir="in" link="Link53" />
+            </Algorithm>
+        </Schematic>
+    </IC>
+</NetList>
