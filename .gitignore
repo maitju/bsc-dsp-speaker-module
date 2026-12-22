@@ -1,0 +1,40 @@
+# Altium
+electronics/History/
+electronics/__Previews/
+electronics/Project Logs for */
+electronics/*.PrjPCBStructure
+electronics/*.SchDocPreview
+electronics/*.PcbDocPreview
+
+# STM32CubeIDE
+software/Debug/
+software/Release/
+software/.settings/
+software/.mxproject
+software/*.launch
+software/IC 1_ADAU1701_DSP
+
+# build-artefaktid  
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.map
+*.list
+*.bin
+*.hex
+
+# SigmaStudio
+software/IC 1_ADAU1701_DSP/
+
+# OS / Office
+Thumbs.db
+desktop.ini
+~$*
+
+#test images
+img/
+
+#venv
+dsp_venv/
