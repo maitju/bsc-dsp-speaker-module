@@ -16,6 +16,6 @@ ADAU1701_DSP.dspproj    - ADAU1701 SigmaStudio projekti fail
 
 ```
 
-##Moodulile laadimine
-- *Püsivara*: Kompileeri ja lae moodulile kasutades ST-Linki. Kõige lihtsam on seda teha kasutades STM32CubeIDEt.
-- *Heliprotsessori programm*: Sigmastudio projekt. Eraldi peale ei pea laadima. Genereeritud C päisefailid peavad olema Dsp/Gen alamkaustas.
+## Moodulile laadimine
+- **Püsivara**: Kompileeri ja lae moodulile kasutades ST-Linki. Kõige lihtsam on seda teha kasutades STM32CubeIDEt.
+- **Heliprotsessori programm**: Sigmastudio projekt. Eraldi peale ei pea laadima. Küll aga genereeritud C päisefailid peavad olema Dsp/Gen alamkaustas.
